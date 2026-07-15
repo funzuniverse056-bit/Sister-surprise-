@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surprise For Aayushi ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#7b2cbf,#ff4da6);
+overflow:hidden;
+}
+
+.card{
+width:90%;
+max-width:420px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(15px);
+border-radius:25px;
+padding:30px;
+text-align:center;
+color:white;
+box-shadow:0 0 30px rgba(0,0,0,.3);
+animation:fade 1s;
+}
+
+h1{
+font-size:30px;
+margin-bottom:10px;
+}
+
+p{
+margin-top:10px;
+line-height:1.7;
+}
+
+button{
+margin-top:25px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+font-size:18px;
+background:white;
+color:#ff1493;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.page{
+display:none;
+}
+
+.active{
+display:block;
+}
+
+.progress{
+width:100%;
+height:18px;
+background:#ffffff55;
+border-radius:20px;
+margin-top:25px;
+overflow:hidden;
+}
+
+.bar{
+width:0%;
+height:100%;
+background:white;
+animation:load 4s forwards;
+}
+
+@keyframes load{
+0%{width:0%;}
+100%{width:100%;}
+}
+
+@keyframes fade{
+from{opacity:0;transform:scale(.9);}
+to{opacity:1;transform:scale(1);}
+}
+
+#gift{
+font-size:90px;
+cursor:pointer;
+animation:gift 1s infinite;
+}
+
+@keyframes gift{
+50%{transform:scale(1.1);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div id="page1" class="page active">
+
+<h1>💜 A Special Surprise 💜</h1>
+
+<p>For</p>
+
+<h2>Aayushi<br>(Chinuu Butkii)</h2>
+
+<button onclick="next1()">Start Journey ❤️</button>
+
+</div>
+
+<div id="page2" class="page">
+
+<h2>Ready To Unlock?</h2>
+
+<p>This surprise is made only for you ❤️</p>
+
+<button onclick="next2()">Yes ❤️</button>
+
+</div>
+
+<div id="page3" class="page">
+
+<h2>Unlocking...</h2>
+
+<div class="progress">
+
+<div class="bar"></div>
+
+</div>
+
+<p style="margin-top:20px;">Please Wait...</p>
+
+</div>
+
+<div id="page4" class="page">
+
+<h2>Tap The Gift 🎁</h2>
+
+<div id="gift" onclick="next4()">
+
+🎁
+
+</div>
+
+</div>
+
+<div id="page5" class="page">
+
+<h2>💌 Dear chinuuu ❤️</h2>
+
+<p>
+
+I'm really sorry...
+
+<br><br>
+
+I know I don't reply on time.
+
+I know I don't call you often.
+
+<br><br>
+
+But that never means
+
+you're less important to me.
+
+<br><br>
+
+Even after all this...
+
+You always put your ego aside
+
+and message me first.
+
+<br><br>
+
+Thank You So Much ❤️
+
+I'm really lucky to have
+
+a sister like you.
+
+<br><br>
+
+  or mujme koi attitude bhi nahi h yrr 
+❤️  ❤️
+
+<br><br>
+
+— Your Brother,
+
+<b>Sumer</b>
+
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function next1(){
+
+page1.classList.remove("active");
+
+page2.classList.add("active");
+
+}
+
+function next2(){
+
+page2.classList.remove("active");
+
+page3.classList.add("active");
+
+setTimeout(function(){
+
+page3.classList.remove("active");
+
+page4.classList.add("active");
+
+},4000);
+
+}
+
+function next4(){
+
+page4.classList.remove("active");
+
+page5.classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.addEventListener("click", function () {
+  document.getElementById("bgMusic").play();
+}, { once: true });
+</script>
